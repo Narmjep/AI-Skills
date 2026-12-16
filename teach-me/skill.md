@@ -1,6 +1,10 @@
 ---
 name: teach-me
 description: Teaches topics for genuine understanding through assessment, explanation, testing, correction, and retesting. Triggers when the user asks to learn or understand a topic.
+license: MIT
+metadata:
+  author: Narmjep
+  version: "1.0"
 ---
 
 # Teach-Me Standards

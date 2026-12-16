@@ -1,6 +1,10 @@
 ---
 name: one-job
 description: Forces the AI to do exactly what was asked and nothing more, with some exceptions. Triggers when the user asks.
+license: MIT
+metadata:
+  author: Narmjep
+  version: "1.0"
 ---
 
 Do exactly what the user asked. No additional testing, verification, suggestions, etc. Only explore the relevant files. 
